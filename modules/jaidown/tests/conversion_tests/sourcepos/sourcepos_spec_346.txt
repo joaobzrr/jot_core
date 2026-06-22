@@ -1,0 +1,3 @@
+<https://foo.bar.`baz>`
+<<<SPLIT>>>
+<p data-start-line="1" data-start-col="1" data-end-line="1" data-end-col="24"><a href="https://foo.bar.%60baz" data-start-line="1" data-start-col="1" data-end-line="1" data-end-col="23">https://foo.bar.`baz</a>`</p>

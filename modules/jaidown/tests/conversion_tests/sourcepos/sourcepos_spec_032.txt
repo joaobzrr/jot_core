@@ -1,0 +1,3 @@
+[foo](/f&ouml;&ouml; "f&ouml;&ouml;")
+<<<SPLIT>>>
+<p data-start-line="1" data-start-col="1" data-end-line="1" data-end-col="38"><a href="/f%C3%B6%C3%B6" title="föö" data-start-line="1" data-start-col="1" data-end-line="1" data-end-col="38">foo</a></p>

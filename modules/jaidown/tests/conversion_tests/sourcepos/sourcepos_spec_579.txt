@@ -1,0 +1,3 @@
+My ![foo bar](/path/to/train.jpg  "title"   )
+<<<SPLIT>>>
+<p data-start-line="1" data-start-col="1" data-end-line="1" data-end-col="46">My <img src="/path/to/train.jpg" alt="foo bar" title="title" data-start-line="1" data-start-col="4" data-end-line="1" data-end-col="46" /></p>

@@ -1,0 +1,21 @@
+1.  foo
+
+    ```
+    bar
+    ```
+
+    baz
+
+    > bam
+<<<SPLIT>>>
+<ol data-start-line="1" data-start-col="1" data-end-line="9" data-end-col="10">
+<li data-start-line="1" data-start-col="1" data-end-line="9" data-end-col="10">
+<p data-start-line="1" data-start-col="5" data-end-line="1" data-end-col="8">foo</p>
+<pre><code data-start-line="3" data-start-col="5" data-end-line="5" data-end-col="8">bar
+</code></pre>
+<p data-start-line="7" data-start-col="5" data-end-line="7" data-end-col="8">baz</p>
+<blockquote data-start-line="9" data-start-col="5" data-end-line="9" data-end-col="10">
+<p data-start-line="9" data-start-col="7" data-end-line="9" data-end-col="10">bam</p>
+</blockquote>
+</li>
+</ol>

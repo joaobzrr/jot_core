@@ -1,0 +1,9 @@
+&nbsp &x; &#; &#x;
+&#87654321;
+&#abcdef0;
+&ThisIsNotDefined; &hi?;
+<<<SPLIT>>>
+<p data-start-line="1" data-start-col="1" data-end-line="4" data-end-col="25">&amp;nbsp &amp;x; &amp;#; &amp;#x;
+&amp;#87654321;
+&amp;#abcdef0;
+&amp;ThisIsNotDefined; &amp;hi?;</p>

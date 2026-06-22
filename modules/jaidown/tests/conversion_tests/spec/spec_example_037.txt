@@ -1,0 +1,5 @@
+&#42;foo&#42;
+*foo*
+<<<SPLIT>>>
+<p>*foo*
+<em>foo</em></p>

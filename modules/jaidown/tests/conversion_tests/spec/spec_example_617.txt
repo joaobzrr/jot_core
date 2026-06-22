@@ -1,0 +1,3 @@
+Foo <responsive-image src="foo.jpg" />
+<<<SPLIT>>>
+<p>Foo <responsive-image src="foo.jpg" /></p>

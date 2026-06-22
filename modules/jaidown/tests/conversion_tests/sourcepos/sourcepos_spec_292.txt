@@ -1,0 +1,13 @@
+> 1. > Blockquote
+continued here.
+<<<SPLIT>>>
+<blockquote data-start-line="1" data-start-col="1" data-end-line="2" data-end-col="16">
+<ol data-start-line="1" data-start-col="3" data-end-line="2" data-end-col="16">
+<li data-start-line="1" data-start-col="3" data-end-line="2" data-end-col="16">
+<blockquote data-start-line="1" data-start-col="6" data-end-line="2" data-end-col="16">
+<p data-start-line="1" data-start-col="8" data-end-line="2" data-end-col="16">Blockquote
+continued here.</p>
+</blockquote>
+</li>
+</ol>
+</blockquote>

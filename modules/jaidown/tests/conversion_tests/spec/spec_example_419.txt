@@ -1,0 +1,3 @@
+*foo [*bar*](/url)*
+<<<SPLIT>>>
+<p><em>foo <a href="/url"><em>bar</em></a></em></p>

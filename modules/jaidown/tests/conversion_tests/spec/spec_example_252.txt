@@ -1,0 +1,11 @@
+>     code
+
+>    not code
+<<<SPLIT>>>
+<blockquote>
+<pre><code>code
+</code></pre>
+</blockquote>
+<blockquote>
+<p>not code</p>
+</blockquote>

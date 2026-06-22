@@ -1,0 +1,11 @@
+>     code
+
+>    not code
+<<<SPLIT>>>
+<blockquote data-start-line="1" data-start-col="1" data-end-line="1" data-end-col="11">
+<pre><code data-start-line="1" data-start-col="3" data-end-line="1" data-end-col="11">code
+</code></pre>
+</blockquote>
+<blockquote data-start-line="3" data-start-col="1" data-end-line="3" data-end-col="14">
+<p data-start-line="3" data-start-col="6" data-end-line="3" data-end-col="14">not code</p>
+</blockquote>

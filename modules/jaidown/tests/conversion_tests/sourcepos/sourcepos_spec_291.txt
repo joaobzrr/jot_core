@@ -1,0 +1,7 @@
+  1.  A paragraph
+    with two lines.
+<<<SPLIT>>>
+<ol data-start-line="1" data-start-col="3" data-end-line="2" data-end-col="20">
+<li data-start-line="1" data-start-col="3" data-end-line="2" data-end-col="20">A paragraph
+with two lines.</li>
+</ol>

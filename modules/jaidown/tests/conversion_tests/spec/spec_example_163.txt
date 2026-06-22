@@ -1,0 +1,7 @@
+<Warning>
+*bar*
+</Warning>
+<<<SPLIT>>>
+<Warning>
+*bar*
+</Warning>

@@ -1,0 +1,3 @@
+[link](foo(and(bar))
+<<<SPLIT>>>
+<p>[link](foo(and(bar))</p>

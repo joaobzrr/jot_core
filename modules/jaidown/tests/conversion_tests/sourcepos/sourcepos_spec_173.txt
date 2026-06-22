@@ -1,0 +1,9 @@
+<style
+  type="text/css">
+
+foo
+<<<SPLIT>>>
+<style
+  type="text/css">
+
+foo

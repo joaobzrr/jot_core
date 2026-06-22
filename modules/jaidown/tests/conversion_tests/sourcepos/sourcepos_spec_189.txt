@@ -1,0 +1,7 @@
+<div>
+*Emphasized* text.
+</div>
+<<<SPLIT>>>
+<div>
+*Emphasized* text.
+</div>

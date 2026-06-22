@@ -1,0 +1,7 @@
+ <div>
+  *hello*
+         <foo><a>
+<<<SPLIT>>>
+ <div>
+  *hello*
+         <foo><a>

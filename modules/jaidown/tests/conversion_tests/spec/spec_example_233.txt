@@ -1,0 +1,9 @@
+> bar
+baz
+> foo
+<<<SPLIT>>>
+<blockquote>
+<p>bar
+baz
+foo</p>
+</blockquote>

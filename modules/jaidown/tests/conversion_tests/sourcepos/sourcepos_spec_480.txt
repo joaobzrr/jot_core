@@ -1,0 +1,3 @@
+**a<https://foo.bar/?q=**>
+<<<SPLIT>>>
+<p data-start-line="1" data-start-col="1" data-end-line="1" data-end-col="27">**a<a href="https://foo.bar/?q=**" data-start-line="1" data-start-col="4" data-end-line="1" data-end-col="27">https://foo.bar/?q=**</a></p>

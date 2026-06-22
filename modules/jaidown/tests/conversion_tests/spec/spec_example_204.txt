@@ -1,0 +1,6 @@
+[foo]
+
+[foo]: first
+[foo]: second
+<<<SPLIT>>>
+<p><a href="first">foo</a></p>

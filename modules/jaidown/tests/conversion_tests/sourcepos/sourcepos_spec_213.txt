@@ -1,0 +1,8 @@
+Foo
+[bar]: /baz
+
+[bar]
+<<<SPLIT>>>
+<p data-start-line="1" data-start-col="1" data-end-line="2" data-end-col="12">Foo
+[bar]: /baz</p>
+<p data-start-line="4" data-start-col="1" data-end-line="4" data-end-col="6">[bar]</p>

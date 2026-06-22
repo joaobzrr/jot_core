@@ -1,0 +1,8 @@
+Foo
+-------------------------
+
+Foo
+=
+<<<SPLIT>>>
+<h2 data-start-line="1" data-start-col="1" data-end-line="2" data-end-col="26">Foo</h2>
+<h1 data-start-line="4" data-start-col="1" data-end-line="5" data-end-col="2">Foo</h1>

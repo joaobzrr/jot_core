@@ -1,0 +1,8 @@
+Foo *bar*
+=========
+
+Foo *bar*
+---------
+<<<SPLIT>>>
+<h1 data-start-line="1" data-start-col="1" data-end-line="2" data-end-col="10">Foo <em data-start-line="1" data-start-col="5" data-end-line="1" data-end-col="10">bar</em></h1>
+<h2 data-start-line="4" data-start-col="1" data-end-line="5" data-end-col="10">Foo <em data-start-line="4" data-start-col="5" data-end-line="4" data-end-col="10">bar</em></h2>

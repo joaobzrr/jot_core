@@ -1,0 +1,10 @@
+foo
+```
+bar
+```
+baz
+<<<SPLIT>>>
+<p data-start-line="1" data-start-col="1" data-end-line="1" data-end-col="4">foo</p>
+<pre><code data-start-line="2" data-start-col="1" data-end-line="4" data-end-col="4">bar
+</code></pre>
+<p data-start-line="5" data-start-col="1" data-end-line="5" data-end-col="4">baz</p>

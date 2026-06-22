@@ -1,0 +1,5 @@
+[Foo]
+
+[foo]: /url "title"
+<<<SPLIT>>>
+<p><a href="/url" title="title">Foo</a></p>

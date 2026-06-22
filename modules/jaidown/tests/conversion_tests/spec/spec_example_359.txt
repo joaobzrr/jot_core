@@ -1,0 +1,3 @@
+a_"foo"_
+<<<SPLIT>>>
+<p>a_&quot;foo&quot;_</p>

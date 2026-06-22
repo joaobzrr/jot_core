@@ -1,0 +1,35 @@
+## TODO
+
+- [x] Get rid of `maybe_lazy` parameter in block parser open functions.
+- [x] Get rid of `Document_Context.last_open_block`.
+- [x] Store previous lines into an array. When the current block is closed, reset the array.
+- [x] Remove OPEN flag.
+- [x] Add `Parser_Context`
+- [x] Have separate nodes for indented vs fenced code blocks and atx vs setext headings.
+- [x] Move close functions into block parser API
+- [x] Figure out a different way to do setext headings.
+- [x] Figure out a different way to include last line of HTML block.
+- [x] Merge code block, heading, and emphasis node variants into unified types
+- [x] Split tests into individual files.
+- [x] Extract link reference handling to paragraph transformer.
+- [x] Replace string-keyed Any store with compile-time indexed typed context store.
+- [x] Fix try() to re-apply the * operator when emitting calls with address-of scanner arguments
+- [x] Refactor Block_Scanner to exclude line endings from source, simplifying parser logic across all block parsers.
+- [x] Centralize indented line checks into parser loop with can_open_on_indented_line flag.
+- [x] Simplify match_string to take single string and return bool.
+- [x] Remove match_while macro and generic scanner functions in favor of scanner-specific implementations.
+- [x] Store full document source in Block_Scanner with explicit line_start/line_end boundaries instead of per-line slicing.
+- [x] Flatten Scanner structs and add generic Savepoint.
+- [x] Add Document_Header with Pool allocator and parser_free for memory management.
+- [ ] Be more judicious about what is all caps and what is not.
+- [ ] Get rid of Jaison.
+- [ ] Get rid of list indent field now that we have content column.
+- [ ] Initialize `Parser` on `parse()` and `Renderer` on `render()`.
+- [ ] Store both content and first nonspace character columns for block nodes?.
+- [ ] Find out the proper way to iterate through blocks in inline parsing.
+- [ ] Figure out a different way to do the list optimization.
+- [ ] Only name true constants with all uppercase.
+- [ ] Use autocast more.
+- [ ] Add for_expansion for `[]Prioritized`.
+- [ ] Add the ability to easily get the child count of a node.
+- [ ] Rename node structs to start with Node_ prefix.

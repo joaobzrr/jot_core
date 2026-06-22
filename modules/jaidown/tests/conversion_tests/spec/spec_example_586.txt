@@ -1,0 +1,5 @@
+![Foo][]
+
+[foo]: /url "title"
+<<<SPLIT>>>
+<p><img src="/url" alt="Foo" title="title" /></p>

@@ -1,0 +1,5 @@
+[ẞ]
+
+[SS]: /url
+<<<SPLIT>>>
+<p><a href="/url">ẞ</a></p>

@@ -1,0 +1,7 @@
+<script>
+foo
+</script>1. *bar*
+<<<SPLIT>>>
+<script>
+foo
+</script>1. *bar*

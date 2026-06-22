@@ -1,0 +1,9 @@
+```
+[foo]: /url
+```
+
+[foo]
+<<<SPLIT>>>
+<pre><code data-start-line="1" data-start-col="1" data-end-line="3" data-end-col="4">[foo]: /url
+</code></pre>
+<p data-start-line="5" data-start-col="1" data-end-line="5" data-end-col="6">[foo]</p>

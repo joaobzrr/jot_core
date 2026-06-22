@@ -1,0 +1,3 @@
+[foo`](/uri)`
+<<<SPLIT>>>
+<p>[foo<code>](/uri)</code></p>

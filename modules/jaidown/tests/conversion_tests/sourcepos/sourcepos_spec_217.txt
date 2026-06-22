@@ -1,0 +1,12 @@
+[foo]: /foo-url "foo"
+[bar]: /bar-url
+  "bar"
+[baz]: /baz-url
+
+[foo],
+[bar],
+[baz]
+<<<SPLIT>>>
+<p data-start-line="6" data-start-col="1" data-end-line="8" data-end-col="6"><a href="/foo-url" title="foo" data-start-line="6" data-start-col="1" data-end-line="6" data-end-col="6">foo</a>,
+<a href="/bar-url" title="bar" data-start-line="7" data-start-col="1" data-end-line="7" data-end-col="6">bar</a>,
+<a href="/baz-url" data-start-line="8" data-start-col="1" data-end-line="8" data-end-col="6">baz</a></p>

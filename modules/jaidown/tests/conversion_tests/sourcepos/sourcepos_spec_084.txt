@@ -1,0 +1,12 @@
+   Foo
+---
+
+  Foo
+-----
+
+  Foo
+  ===
+<<<SPLIT>>>
+<h2 data-start-line="1" data-start-col="4" data-end-line="2" data-end-col="4">Foo</h2>
+<h2 data-start-line="4" data-start-col="3" data-end-line="5" data-end-col="6">Foo</h2>
+<h1 data-start-line="7" data-start-col="3" data-end-line="8" data-end-col="6">Foo</h1>

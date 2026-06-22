@@ -1,0 +1,8 @@
+# [Foo]
+[foo]: /url
+> bar
+<<<SPLIT>>>
+<h1><a href="/url">Foo</a></h1>
+<blockquote>
+<p>bar</p>
+</blockquote>

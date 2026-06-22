@@ -1,0 +1,6 @@
+        foo
+    bar
+<<<SPLIT>>>
+<pre><code data-start-line="1" data-start-col="1" data-end-line="2" data-end-col="8">    foo
+bar
+</code></pre>

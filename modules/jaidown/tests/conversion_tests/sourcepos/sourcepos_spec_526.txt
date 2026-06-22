@@ -1,0 +1,3 @@
+[foo<https://example.com/?search=](uri)>
+<<<SPLIT>>>
+<p data-start-line="1" data-start-col="1" data-end-line="1" data-end-col="41">[foo<a href="https://example.com/?search=%5D(uri)" data-start-line="1" data-start-col="5" data-end-line="1" data-end-col="41">https://example.com/?search=](uri)</a></p>

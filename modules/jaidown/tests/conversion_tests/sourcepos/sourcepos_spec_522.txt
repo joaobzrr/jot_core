@@ -1,0 +1,3 @@
+[foo *bar](baz*)
+<<<SPLIT>>>
+<p data-start-line="1" data-start-col="1" data-end-line="1" data-end-col="17"><a href="baz*" data-start-line="1" data-start-col="1" data-end-line="1" data-end-col="17">foo *bar</a></p>

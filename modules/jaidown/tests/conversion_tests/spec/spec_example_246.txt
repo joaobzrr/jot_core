@@ -1,0 +1,11 @@
+> aaa
+***
+> bbb
+<<<SPLIT>>>
+<blockquote>
+<p>aaa</p>
+</blockquote>
+<hr />
+<blockquote>
+<p>bbb</p>
+</blockquote>

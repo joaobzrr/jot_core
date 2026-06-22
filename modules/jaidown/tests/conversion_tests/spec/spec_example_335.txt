@@ -1,0 +1,7 @@
+``
+foo
+bar  
+baz
+``
+<<<SPLIT>>>
+<p><code>foo bar   baz</code></p>

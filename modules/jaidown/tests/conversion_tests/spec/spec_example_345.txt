@@ -1,0 +1,3 @@
+`<https://foo.bar.`baz>`
+<<<SPLIT>>>
+<p><code>&lt;https://foo.bar.</code>baz&gt;`</p>

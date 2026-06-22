@@ -1,0 +1,41 @@
+#module_parameters (DEBUG := false);
+
+#load "node.jai";
+#load "renderer.jai";
+#load "helpers.jai";
+#load "scanner/scanner.jai";
+#load "scanner/try.jai";
+#load "html/html.jai";
+#load "html/entities.jai";
+#load "unicode/unicode.jai";
+#load "unicode/case_fold.jai";
+#load "unicode/punct.jai";
+#load "parser/parser.jai";
+#load "parser/context_store.jai";
+#load "parser/delimiters.jai";
+#load "parser/link_ref.jai";
+#load "parser/atx_heading.jai";
+#load "parser/autolink.jai";
+#load "parser/blockquote.jai";
+#load "parser/code_span.jai";
+#load "parser/emphasis.jai";
+#load "parser/fenced_code_block.jai";
+#load "parser/html_block.jai";
+#load "parser/indented_code_block.jai";
+#load "parser/link.jai";
+#load "parser/list.jai";
+#load "parser/list_item.jai";
+#load "parser/paragraph.jai";
+#load "parser/raw_html.jai";
+#load "parser/setext_heading.jai";
+#load "parser/thematic_break.jai";
+
+#load "extension/wikilink.jai";
+#load "extension/identifier.jai";
+
+#import "Basic";
+#import "String";
+#import "Hash_Table";
+#import "Pool";
+#import "Unicode";
+#import "Sort";

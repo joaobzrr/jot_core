@@ -1,0 +1,3 @@
+Multiple     spaces
+<<<SPLIT>>>
+<p>Multiple     spaces</p>

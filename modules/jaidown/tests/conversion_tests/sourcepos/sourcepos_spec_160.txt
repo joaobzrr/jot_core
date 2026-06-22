@@ -1,0 +1,7 @@
+<table><tr><td>
+foo
+</td></tr></table>
+<<<SPLIT>>>
+<table><tr><td>
+foo
+</td></tr></table>

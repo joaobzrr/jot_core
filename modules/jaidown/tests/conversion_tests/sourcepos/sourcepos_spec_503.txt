@@ -1,0 +1,3 @@
+[link](foo%20b&auml;)
+<<<SPLIT>>>
+<p data-start-line="1" data-start-col="1" data-end-line="1" data-end-col="22"><a href="foo%20b%C3%A4" data-start-line="1" data-start-col="1" data-end-line="1" data-end-col="22">link</a></p>

@@ -1,0 +1,7 @@
+ ### foo
+  ## foo
+   # foo
+<<<SPLIT>>>
+<h3 data-start-line="1" data-start-col="2" data-end-line="1" data-end-col="9">foo</h3>
+<h2 data-start-line="2" data-start-col="3" data-end-line="2" data-end-col="9">foo</h2>
+<h1 data-start-line="3" data-start-col="4" data-end-line="3" data-end-col="9">foo</h1>

@@ -1,0 +1,3 @@
+[link](/url 'title "and" title')
+<<<SPLIT>>>
+<p data-start-line="1" data-start-col="1" data-end-line="1" data-end-col="33"><a href="/url" title="title &quot;and&quot; title" data-start-line="1" data-start-col="1" data-end-line="1" data-end-col="33">link</a></p>

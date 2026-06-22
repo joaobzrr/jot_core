@@ -1,0 +1,9 @@
+*$*alpha.
+
+*£*bravo.
+
+*€*charlie.
+<<<SPLIT>>>
+<p data-start-line="1" data-start-col="1" data-end-line="1" data-end-col="10">*$*alpha.</p>
+<p data-start-line="3" data-start-col="1" data-end-line="3" data-end-col="10">*£*bravo.</p>
+<p data-start-line="5" data-start-col="1" data-end-line="5" data-end-col="12">*€*charlie.</p>

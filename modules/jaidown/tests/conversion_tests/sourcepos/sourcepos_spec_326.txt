@@ -1,0 +1,24 @@
+- a
+  - b
+  - c
+
+- d
+  - e
+  - f
+<<<SPLIT>>>
+<ul data-start-line="1" data-start-col="1" data-end-line="7" data-end-col="6">
+<li data-start-line="1" data-start-col="1" data-end-line="3" data-end-col="6">
+<p data-start-line="1" data-start-col="3" data-end-line="1" data-end-col="4">a</p>
+<ul data-start-line="2" data-start-col="3" data-end-line="3" data-end-col="6">
+<li data-start-line="2" data-start-col="3" data-end-line="2" data-end-col="6">b</li>
+<li data-start-line="3" data-start-col="3" data-end-line="3" data-end-col="6">c</li>
+</ul>
+</li>
+<li data-start-line="5" data-start-col="1" data-end-line="7" data-end-col="6">
+<p data-start-line="5" data-start-col="3" data-end-line="5" data-end-col="4">d</p>
+<ul data-start-line="6" data-start-col="3" data-end-line="7" data-end-col="6">
+<li data-start-line="6" data-start-col="3" data-end-line="6" data-end-col="6">e</li>
+<li data-start-line="7" data-start-col="3" data-end-line="7" data-end-col="6">f</li>
+</ul>
+</li>
+</ul>

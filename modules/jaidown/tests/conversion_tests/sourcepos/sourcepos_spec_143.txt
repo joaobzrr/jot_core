@@ -1,0 +1,10 @@
+~~~~    ruby startline=3 $%@#$
+def foo(x)
+  return 3
+end
+~~~~~~~
+<<<SPLIT>>>
+<pre><code class="language-ruby" data-start-line="1" data-start-col="1" data-end-line="5" data-end-col="8">def foo(x)
+  return 3
+end
+</code></pre>

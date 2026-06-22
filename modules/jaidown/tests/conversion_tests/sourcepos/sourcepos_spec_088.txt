@@ -1,0 +1,10 @@
+Foo
+= =
+
+Foo
+--- -
+<<<SPLIT>>>
+<p data-start-line="1" data-start-col="1" data-end-line="2" data-end-col="4">Foo
+= =</p>
+<p data-start-line="4" data-start-col="1" data-end-line="4" data-end-col="4">Foo</p>
+<hr data-start-line="5" data-start-col="1" data-end-line="5" data-end-col="6" />

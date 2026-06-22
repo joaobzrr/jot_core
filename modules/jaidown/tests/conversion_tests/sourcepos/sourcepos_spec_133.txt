@@ -1,0 +1,10 @@
+   ```
+   aaa
+    aaa
+  aaa
+   ```
+<<<SPLIT>>>
+<pre><code data-start-line="1" data-start-col="4" data-end-line="5" data-end-col="7">aaa
+ aaa
+aaa
+</code></pre>

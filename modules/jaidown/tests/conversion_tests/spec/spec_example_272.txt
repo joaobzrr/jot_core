@@ -1,0 +1,11 @@
+    indented code
+
+paragraph
+
+    more code
+<<<SPLIT>>>
+<pre><code>indented code
+</code></pre>
+<p>paragraph</p>
+<pre><code>more code
+</code></pre>

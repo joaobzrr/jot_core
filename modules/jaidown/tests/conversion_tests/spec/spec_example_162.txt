@@ -1,0 +1,7 @@
+<a href="foo">
+*bar*
+</a>
+<<<SPLIT>>>
+<a href="foo">
+*bar*
+</a>

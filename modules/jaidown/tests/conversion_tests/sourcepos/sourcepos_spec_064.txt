@@ -1,0 +1,6 @@
+#5 bolt
+
+#hashtag
+<<<SPLIT>>>
+<p data-start-line="1" data-start-col="1" data-end-line="1" data-end-col="8">#5 bolt</p>
+<p data-start-line="3" data-start-col="1" data-end-line="3" data-end-col="9">#hashtag</p>

@@ -1,0 +1,10 @@
+Foo
+= =
+
+Foo
+--- -
+<<<SPLIT>>>
+<p>Foo
+= =</p>
+<p>Foo</p>
+<hr />

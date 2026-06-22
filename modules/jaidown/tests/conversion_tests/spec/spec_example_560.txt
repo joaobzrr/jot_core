@@ -1,0 +1,5 @@
+[[bar [foo]
+
+[foo]: /url
+<<<SPLIT>>>
+<p>[[bar <a href="/url">foo</a></p>

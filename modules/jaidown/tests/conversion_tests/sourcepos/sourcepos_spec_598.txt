@@ -1,0 +1,3 @@
+<a+b+c:d>
+<<<SPLIT>>>
+<p data-start-line="1" data-start-col="1" data-end-line="1" data-end-col="10"><a href="a+b+c:d" data-start-line="1" data-start-col="1" data-end-line="1" data-end-col="10">a+b+c:d</a></p>

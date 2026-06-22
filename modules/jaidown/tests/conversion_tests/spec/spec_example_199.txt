@@ -1,0 +1,6 @@
+[foo]:
+
+[foo]
+<<<SPLIT>>>
+<p>[foo]:</p>
+<p>[foo]</p>

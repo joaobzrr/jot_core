@@ -1,0 +1,9 @@
+>     foo
+    bar
+<<<SPLIT>>>
+<blockquote>
+<pre><code>foo
+</code></pre>
+</blockquote>
+<pre><code>bar
+</code></pre>

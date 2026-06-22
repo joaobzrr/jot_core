@@ -1,0 +1,5 @@
+<a foo="bar" bam = 'baz <em>"</em>'
+_boolean zoop:33=zoop:33 />
+<<<SPLIT>>>
+<p data-start-line="1" data-start-col="1" data-end-line="2" data-end-col="28"><a foo="bar" bam = 'baz <em>"</em>'
+_boolean zoop:33=zoop:33 /></p>

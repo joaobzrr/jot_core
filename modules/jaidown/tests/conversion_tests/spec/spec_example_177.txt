@@ -1,0 +1,5 @@
+<!-- foo -->*bar*
+*baz*
+<<<SPLIT>>>
+<!-- foo -->*bar*
+<p><em>baz</em></p>

@@ -1,0 +1,6 @@
+[foo][ref[bar]]
+
+[ref[bar]]: /uri
+<<<SPLIT>>>
+<p>[foo][ref[bar]]</p>
+<p>[ref[bar]]: /uri</p>

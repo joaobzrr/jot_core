@@ -1,0 +1,3 @@
+`f&ouml;&ouml;`
+<<<SPLIT>>>
+<p><code>f&amp;ouml;&amp;ouml;</code></p>

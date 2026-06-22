@@ -1,0 +1,3 @@
+__foo bar__
+<<<SPLIT>>>
+<p><strong>foo bar</strong></p>

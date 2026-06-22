@@ -1,0 +1,7 @@
+> bar
+baz
+<<<SPLIT>>>
+<blockquote>
+<p>bar
+baz</p>
+</blockquote>

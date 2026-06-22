@@ -1,0 +1,11 @@
+<!-- Foo
+
+bar
+   baz -->
+okay
+<<<SPLIT>>>
+<!-- Foo
+
+bar
+   baz -->
+<p>okay</p>

@@ -1,0 +1,5 @@
+[![moon](moon.jpg)][ref]
+
+[ref]: /uri
+<<<SPLIT>>>
+<p><a href="/uri"><img src="moon.jpg" alt="moon" /></a></p>

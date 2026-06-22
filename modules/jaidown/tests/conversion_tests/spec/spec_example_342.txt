@@ -1,0 +1,3 @@
+[not a `link](/foo`)
+<<<SPLIT>>>
+<p>[not a <code>link](/foo</code>)</p>

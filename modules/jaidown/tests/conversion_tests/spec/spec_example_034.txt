@@ -1,0 +1,6 @@
+``` f&ouml;&ouml;
+foo
+```
+<<<SPLIT>>>
+<pre><code class="language-föö">foo
+</code></pre>

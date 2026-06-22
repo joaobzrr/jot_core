@@ -1,0 +1,11 @@
+    indented code
+
+paragraph
+
+    more code
+<<<SPLIT>>>
+<pre><code data-start-line="1" data-start-col="1" data-end-line="1" data-end-col="18">indented code
+</code></pre>
+<p data-start-line="3" data-start-col="1" data-end-line="3" data-end-col="10">paragraph</p>
+<pre><code data-start-line="5" data-start-col="1" data-end-line="5" data-end-col="14">more code
+</code></pre>

@@ -1,0 +1,5 @@
+<a  /><b2
+data="foo" >
+<<<SPLIT>>>
+<p><a  /><b2
+data="foo" ></p>

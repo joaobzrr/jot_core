@@ -1,0 +1,3 @@
+<del>*foo*</del>
+<<<SPLIT>>>
+<p data-start-line="1" data-start-col="1" data-end-line="1" data-end-col="17"><del><em data-start-line="1" data-start-col="6" data-end-line="1" data-end-col="11">foo</em></del></p>

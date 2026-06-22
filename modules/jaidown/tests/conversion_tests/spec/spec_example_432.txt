@@ -1,0 +1,5 @@
+**foo *bar **baz**
+bim* bop**
+<<<SPLIT>>>
+<p><strong>foo <em>bar <strong>baz</strong>
+bim</em> bop</strong></p>

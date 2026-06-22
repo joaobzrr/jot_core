@@ -1,0 +1,5 @@
+![foo][bar]
+
+[bar]: /url
+<<<SPLIT>>>
+<p data-start-line="1" data-start-col="1" data-end-line="1" data-end-col="12"><img src="/url" alt="foo" data-start-line="1" data-start-col="1" data-end-line="1" data-end-col="12" /></p>

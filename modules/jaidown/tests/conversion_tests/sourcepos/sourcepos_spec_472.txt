@@ -1,0 +1,3 @@
+*foo *bar baz*
+<<<SPLIT>>>
+<p data-start-line="1" data-start-col="1" data-end-line="1" data-end-col="15">*foo <em data-start-line="1" data-start-col="6" data-end-line="1" data-end-col="15">bar baz</em></p>

@@ -1,0 +1,7 @@
+<i class="foo">
+*bar*
+</i>
+<<<SPLIT>>>
+<i class="foo">
+*bar*
+</i>

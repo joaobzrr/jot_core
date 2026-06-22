@@ -1,0 +1,5 @@
+*[foo*][ref]
+
+[ref]: /uri
+<<<SPLIT>>>
+<p>*<a href="/uri">foo*</a></p>

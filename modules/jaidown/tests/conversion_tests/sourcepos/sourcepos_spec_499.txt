@@ -1,0 +1,3 @@
+[link](<foo(and(bar)>)
+<<<SPLIT>>>
+<p data-start-line="1" data-start-col="1" data-end-line="1" data-end-col="23"><a href="foo(and(bar)" data-start-line="1" data-start-col="1" data-end-line="1" data-end-col="23">link</a></p>

@@ -1,0 +1,4 @@
+	foo	baz		bim
+<<<SPLIT>>>
+<pre><code>foo	baz		bim
+</code></pre>

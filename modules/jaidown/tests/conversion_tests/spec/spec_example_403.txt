@@ -1,0 +1,3 @@
+__(bar)__.
+<<<SPLIT>>>
+<p><strong>(bar)</strong>.</p>

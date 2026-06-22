@@ -1,0 +1,5 @@
+<style>p{color:red;}</style>
+*foo*
+<<<SPLIT>>>
+<style>p{color:red;}</style>
+<p data-start-line="2" data-start-col="1" data-end-line="2" data-end-col="6"><em data-start-line="2" data-start-col="1" data-end-line="2" data-end-col="6">foo</em></p>

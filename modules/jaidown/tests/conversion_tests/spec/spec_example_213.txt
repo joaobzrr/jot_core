@@ -1,0 +1,8 @@
+Foo
+[bar]: /baz
+
+[bar]
+<<<SPLIT>>>
+<p>Foo
+[bar]: /baz</p>
+<p>[bar]</p>

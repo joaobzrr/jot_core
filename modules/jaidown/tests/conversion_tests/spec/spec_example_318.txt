@@ -1,0 +1,18 @@
+- a
+- ```
+  b
+
+
+  ```
+- c
+<<<SPLIT>>>
+<ul>
+<li>a</li>
+<li>
+<pre><code>b
+
+
+</code></pre>
+</li>
+<li>c</li>
+</ul>

@@ -1,0 +1,5 @@
+foo
+baz
+<<<SPLIT>>>
+<p data-start-line="1" data-start-col="1" data-end-line="2" data-end-col="4">foo
+baz</p>

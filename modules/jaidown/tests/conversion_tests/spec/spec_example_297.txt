@@ -1,0 +1,9 @@
+10) foo
+   - bar
+<<<SPLIT>>>
+<ol start="10">
+<li>foo</li>
+</ol>
+<ul>
+<li>bar</li>
+</ul>

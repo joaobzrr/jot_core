@@ -1,0 +1,3 @@
+<foo@bar.example.com>
+<<<SPLIT>>>
+<p data-start-line="1" data-start-col="1" data-end-line="1" data-end-col="22"><a href="mailto:foo@bar.example.com" data-start-line="1" data-start-col="1" data-end-line="1" data-end-col="22">foo@bar.example.com</a></p>

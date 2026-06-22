@@ -1,0 +1,7 @@
+Foo
+<a href="bar">
+baz
+<<<SPLIT>>>
+<p data-start-line="1" data-start-col="1" data-end-line="3" data-end-col="4">Foo
+<a href="bar">
+baz</p>

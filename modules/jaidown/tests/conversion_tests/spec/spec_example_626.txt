@@ -1,0 +1,6 @@
+foo <!--> foo -->
+
+foo <!---> foo -->
+<<<SPLIT>>>
+<p>foo <!--> foo --&gt;</p>
+<p>foo <!---> foo --&gt;</p>

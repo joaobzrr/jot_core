@@ -1,0 +1,13 @@
+* a
+  > b
+  >
+* c
+<<<SPLIT>>>
+<ul data-start-line="1" data-start-col="1" data-end-line="4" data-end-col="4">
+<li data-start-line="1" data-start-col="1" data-end-line="3" data-end-col="4">a
+<blockquote data-start-line="2" data-start-col="3" data-end-line="3" data-end-col="4">
+<p data-start-line="2" data-start-col="5" data-end-line="2" data-end-col="6">b</p>
+</blockquote>
+</li>
+<li data-start-line="4" data-start-col="1" data-end-line="4" data-end-col="4">c</li>
+</ul>

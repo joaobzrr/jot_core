@@ -1,0 +1,11 @@
+* Foo
+* * *
+* Bar
+<<<SPLIT>>>
+<ul>
+<li>Foo</li>
+</ul>
+<hr />
+<ul>
+<li>Bar</li>
+</ul>

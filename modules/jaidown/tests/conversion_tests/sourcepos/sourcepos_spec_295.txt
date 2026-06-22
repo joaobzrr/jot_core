@@ -1,0 +1,11 @@
+- foo
+ - bar
+  - baz
+   - boo
+<<<SPLIT>>>
+<ul data-start-line="1" data-start-col="1" data-end-line="4" data-end-col="9">
+<li data-start-line="1" data-start-col="1" data-end-line="1" data-end-col="6">foo</li>
+<li data-start-line="2" data-start-col="2" data-end-line="2" data-end-col="7">bar</li>
+<li data-start-line="3" data-start-col="3" data-end-line="3" data-end-col="8">baz</li>
+<li data-start-line="4" data-start-col="4" data-end-line="4" data-end-col="9">boo</li>
+</ul>

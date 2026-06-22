@@ -1,0 +1,13 @@
+<?php
+
+  echo '>';
+
+?>
+okay
+<<<SPLIT>>>
+<?php
+
+  echo '>';
+
+?>
+<p>okay</p>

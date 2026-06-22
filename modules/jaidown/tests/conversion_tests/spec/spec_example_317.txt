@@ -1,0 +1,17 @@
+- a
+- b
+
+  [ref]: /url
+- d
+<<<SPLIT>>>
+<ul>
+<li>
+<p>a</p>
+</li>
+<li>
+<p>b</p>
+</li>
+<li>
+<p>d</p>
+</li>
+</ul>

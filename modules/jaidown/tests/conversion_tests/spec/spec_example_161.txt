@@ -1,0 +1,9 @@
+<div></div>
+``` c
+int x = 33;
+```
+<<<SPLIT>>>
+<div></div>
+``` c
+int x = 33;
+```

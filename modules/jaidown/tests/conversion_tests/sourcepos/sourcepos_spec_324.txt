@@ -1,0 +1,13 @@
+1. ```
+   foo
+   ```
+
+   bar
+<<<SPLIT>>>
+<ol data-start-line="1" data-start-col="1" data-end-line="5" data-end-col="7">
+<li data-start-line="1" data-start-col="1" data-end-line="5" data-end-col="7">
+<pre><code data-start-line="1" data-start-col="4" data-end-line="3" data-end-col="7">foo
+</code></pre>
+<p data-start-line="5" data-start-col="4" data-end-line="5" data-end-col="7">bar</p>
+</li>
+</ol>

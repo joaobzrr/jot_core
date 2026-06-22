@@ -1,0 +1,6 @@
+[foo][bar][baz]
+
+[baz]: /url1
+[foo]: /url2
+<<<SPLIT>>>
+<p>[foo]<a href="/url1">bar</a></p>

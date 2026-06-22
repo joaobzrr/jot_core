@@ -1,0 +1,12 @@
+>>- one
+>>
+  >  > two
+<<<SPLIT>>>
+<blockquote data-start-line="1" data-start-col="1" data-end-line="3" data-end-col="11">
+<blockquote data-start-line="1" data-start-col="2" data-end-line="3" data-end-col="11">
+<ul data-start-line="1" data-start-col="3" data-end-line="2" data-end-col="3">
+<li data-start-line="1" data-start-col="3" data-end-line="1" data-end-col="8">one</li>
+</ul>
+<p data-start-line="3" data-start-col="8" data-end-line="3" data-end-col="11">two</p>
+</blockquote>
+</blockquote>

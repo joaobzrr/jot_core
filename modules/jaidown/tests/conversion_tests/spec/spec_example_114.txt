@@ -1,0 +1,6 @@
+    foo
+bar
+<<<SPLIT>>>
+<pre><code>foo
+</code></pre>
+<p>bar</p>

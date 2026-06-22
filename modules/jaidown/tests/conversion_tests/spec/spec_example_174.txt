@@ -1,0 +1,10 @@
+> <div>
+> foo
+
+bar
+<<<SPLIT>>>
+<blockquote>
+<div>
+foo
+</blockquote>
+<p>bar</p>

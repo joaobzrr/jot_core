@@ -1,0 +1,7 @@
+ ### foo
+  ## foo
+   # foo
+<<<SPLIT>>>
+<h3>foo</h3>
+<h2>foo</h2>
+<h1>foo</h1>

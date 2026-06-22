@@ -1,0 +1,5 @@
+[link](<foo
+bar>)
+<<<SPLIT>>>
+<p>[link](<foo
+bar>)</p>

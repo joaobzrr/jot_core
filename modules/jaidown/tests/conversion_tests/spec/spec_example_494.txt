@@ -1,0 +1,7 @@
+[a](<b)c
+[a](<b)c>
+[a](<b>c)
+<<<SPLIT>>>
+<p>[a](&lt;b)c
+[a](&lt;b)c&gt;
+[a](<b>c)</p>

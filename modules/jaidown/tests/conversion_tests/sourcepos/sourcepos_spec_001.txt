@@ -1,0 +1,4 @@
+	foo	baz		bim
+<<<SPLIT>>>
+<pre><code data-start-line="1" data-start-col="2" data-end-line="1" data-end-col="14">foo	baz		bim
+</code></pre>

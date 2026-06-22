@@ -1,0 +1,15 @@
+<style
+  type="text/css">
+h1 {color:red;}
+
+p {color:blue;}
+</style>
+okay
+<<<SPLIT>>>
+<style
+  type="text/css">
+h1 {color:red;}
+
+p {color:blue;}
+</style>
+<p data-start-line="7" data-start-col="1" data-end-line="7" data-end-col="5">okay</p>

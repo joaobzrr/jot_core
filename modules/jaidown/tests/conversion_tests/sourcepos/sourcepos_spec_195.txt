@@ -1,0 +1,7 @@
+[Foo bar]:
+<my url>
+'title'
+
+[Foo bar]
+<<<SPLIT>>>
+<p data-start-line="5" data-start-col="1" data-end-line="5" data-end-col="10"><a href="my%20url" title="title" data-start-line="5" data-start-col="1" data-end-line="5" data-end-col="10">Foo bar</a></p>

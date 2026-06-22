@@ -1,0 +1,9 @@
+- - foo
+<<<SPLIT>>>
+<ul data-start-line="1" data-start-col="1" data-end-line="1" data-end-col="8">
+<li data-start-line="1" data-start-col="1" data-end-line="1" data-end-col="8">
+<ul data-start-line="1" data-start-col="3" data-end-line="1" data-end-col="8">
+<li data-start-line="1" data-start-col="3" data-end-line="1" data-end-col="8">foo</li>
+</ul>
+</li>
+</ul>

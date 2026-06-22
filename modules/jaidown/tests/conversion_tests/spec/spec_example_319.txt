@@ -1,0 +1,17 @@
+- a
+  - b
+
+    c
+- d
+<<<SPLIT>>>
+<ul>
+<li>a
+<ul>
+<li>
+<p>b</p>
+<p>c</p>
+</li>
+</ul>
+</li>
+<li>d</li>
+</ul>

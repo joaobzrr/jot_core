@@ -1,0 +1,12 @@
+    Foo
+    ---
+
+    Foo
+---
+<<<SPLIT>>>
+<pre><code>Foo
+---
+
+Foo
+</code></pre>
+<hr />

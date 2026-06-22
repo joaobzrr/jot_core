@@ -1,0 +1,6 @@
+Foo
+Bar
+---
+<<<SPLIT>>>
+<h2>Foo
+Bar</h2>

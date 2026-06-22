@@ -1,0 +1,5 @@
+  aaa
+ bbb
+<<<SPLIT>>>
+<p data-start-line="1" data-start-col="3" data-end-line="2" data-end-col="5">aaa
+bbb</p>

@@ -1,0 +1,6 @@
+    a	a
+    ὐ	a
+<<<SPLIT>>>
+<pre><code data-start-line="1" data-start-col="5" data-end-line="2" data-end-col="10">a	a
+ὐ	a
+</code></pre>

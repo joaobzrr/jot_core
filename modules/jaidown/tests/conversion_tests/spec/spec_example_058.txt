@@ -1,0 +1,7 @@
+Foo
+***
+bar
+<<<SPLIT>>>
+<p>Foo</p>
+<hr />
+<p>bar</p>

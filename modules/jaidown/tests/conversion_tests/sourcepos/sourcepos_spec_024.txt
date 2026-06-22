@@ -1,0 +1,6 @@
+``` foo\+bar
+foo
+```
+<<<SPLIT>>>
+<pre><code class="language-foo+bar" data-start-line="1" data-start-col="1" data-end-line="3" data-end-col="4">foo
+</code></pre>

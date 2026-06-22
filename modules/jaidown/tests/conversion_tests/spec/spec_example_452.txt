@@ -1,0 +1,3 @@
+foo __\___
+<<<SPLIT>>>
+<p>foo <strong>_</strong></p>

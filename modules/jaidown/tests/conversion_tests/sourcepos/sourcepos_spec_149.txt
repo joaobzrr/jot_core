@@ -1,0 +1,18 @@
+<table>
+  <tr>
+    <td>
+           hi
+    </td>
+  </tr>
+</table>
+
+okay.
+<<<SPLIT>>>
+<table>
+  <tr>
+    <td>
+           hi
+    </td>
+  </tr>
+</table>
+<p data-start-line="9" data-start-col="1" data-end-line="9" data-end-col="6">okay.</p>

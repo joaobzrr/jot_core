@@ -1,0 +1,3 @@
+`foo``bar``
+<<<SPLIT>>>
+<p>`foo<code>bar</code></p>

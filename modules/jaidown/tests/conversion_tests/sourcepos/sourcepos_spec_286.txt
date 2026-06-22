@@ -1,0 +1,18 @@
+ 1.  A paragraph
+     with two lines.
+
+         indented code
+
+     > A block quote.
+<<<SPLIT>>>
+<ol data-start-line="1" data-start-col="2" data-end-line="6" data-end-col="22">
+<li data-start-line="1" data-start-col="2" data-end-line="6" data-end-col="22">
+<p data-start-line="1" data-start-col="6" data-end-line="2" data-end-col="21">A paragraph
+with two lines.</p>
+<pre><code data-start-line="4" data-start-col="6" data-end-line="4" data-end-col="23">indented code
+</code></pre>
+<blockquote data-start-line="6" data-start-col="6" data-end-line="6" data-end-col="22">
+<p data-start-line="6" data-start-col="8" data-end-line="6" data-end-col="22">A block quote.</p>
+</blockquote>
+</li>
+</ol>

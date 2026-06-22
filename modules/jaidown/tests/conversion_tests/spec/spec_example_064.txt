@@ -1,0 +1,6 @@
+#5 bolt
+
+#hashtag
+<<<SPLIT>>>
+<p>#5 bolt</p>
+<p>#hashtag</p>

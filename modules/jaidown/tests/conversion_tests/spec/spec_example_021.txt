@@ -1,0 +1,3 @@
+<a href="/bar\/)">
+<<<SPLIT>>>
+<a href="/bar\/)">

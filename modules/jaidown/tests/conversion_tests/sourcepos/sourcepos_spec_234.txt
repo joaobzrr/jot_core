@@ -1,0 +1,7 @@
+> foo
+---
+<<<SPLIT>>>
+<blockquote data-start-line="1" data-start-col="1" data-end-line="1" data-end-col="6">
+<p data-start-line="1" data-start-col="3" data-end-line="1" data-end-col="6">foo</p>
+</blockquote>
+<hr data-start-line="2" data-start-col="1" data-end-line="2" data-end-col="4" />

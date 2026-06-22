@@ -1,0 +1,17 @@
+1. a
+
+  2. b
+
+   3. c
+<<<SPLIT>>>
+<ol data-start-line="1" data-start-col="1" data-end-line="5" data-end-col="8">
+<li data-start-line="1" data-start-col="1" data-end-line="1" data-end-col="5">
+<p data-start-line="1" data-start-col="4" data-end-line="1" data-end-col="5">a</p>
+</li>
+<li data-start-line="3" data-start-col="3" data-end-line="3" data-end-col="7">
+<p data-start-line="3" data-start-col="6" data-end-line="3" data-end-col="7">b</p>
+</li>
+<li data-start-line="5" data-start-col="4" data-end-line="5" data-end-col="8">
+<p data-start-line="5" data-start-col="7" data-end-line="5" data-end-col="8">c</p>
+</li>
+</ol>

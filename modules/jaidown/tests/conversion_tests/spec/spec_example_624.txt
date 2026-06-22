@@ -1,0 +1,3 @@
+</a href="foo">
+<<<SPLIT>>>
+<p>&lt;/a href=&quot;foo&quot;&gt;</p>

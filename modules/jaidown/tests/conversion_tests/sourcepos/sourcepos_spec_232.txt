@@ -1,0 +1,9 @@
+> # Foo
+> bar
+baz
+<<<SPLIT>>>
+<blockquote data-start-line="1" data-start-col="1" data-end-line="3" data-end-col="4">
+<h1 data-start-line="1" data-start-col="3" data-end-line="1" data-end-col="8">Foo</h1>
+<p data-start-line="2" data-start-col="3" data-end-line="3" data-end-col="4">bar
+baz</p>
+</blockquote>

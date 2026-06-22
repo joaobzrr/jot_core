@@ -1,0 +1,11 @@
+-     code block
+
+  paragraph
+<<<SPLIT>>>
+<ul>
+<li>
+<pre><code>code block
+</code></pre>
+<p>paragraph</p>
+</li>
+</ul>

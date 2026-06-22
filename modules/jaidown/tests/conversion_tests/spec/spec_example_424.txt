@@ -1,0 +1,3 @@
+__foo _bar_ baz__
+<<<SPLIT>>>
+<p><strong>foo <em>bar</em> baz</strong></p>

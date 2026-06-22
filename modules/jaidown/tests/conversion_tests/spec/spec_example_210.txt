@@ -1,0 +1,4 @@
+[foo]: /url
+"title" ok
+<<<SPLIT>>>
+<p>&quot;title&quot; ok</p>

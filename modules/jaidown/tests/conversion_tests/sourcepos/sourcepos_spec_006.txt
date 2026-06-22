@@ -1,0 +1,6 @@
+>		foo
+<<<SPLIT>>>
+<blockquote data-start-line="1" data-start-col="1" data-end-line="1" data-end-col="7">
+<pre><code data-start-line="1" data-start-col="4" data-end-line="1" data-end-col="7">  foo
+</code></pre>
+</blockquote>

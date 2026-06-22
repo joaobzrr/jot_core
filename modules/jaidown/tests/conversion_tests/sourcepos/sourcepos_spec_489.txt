@@ -1,0 +1,3 @@
+[link](</my uri>)
+<<<SPLIT>>>
+<p data-start-line="1" data-start-col="1" data-end-line="1" data-end-col="18"><a href="/my%20uri" data-start-line="1" data-start-col="1" data-end-line="1" data-end-col="18">link</a></p>

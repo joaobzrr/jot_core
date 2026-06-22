@@ -1,0 +1,8 @@
+    > # Foo
+    > bar
+    > baz
+<<<SPLIT>>>
+<pre><code>&gt; # Foo
+&gt; bar
+&gt; baz
+</code></pre>

@@ -1,0 +1,11 @@
+Foo
+bar
+
+---
+
+baz
+<<<SPLIT>>>
+<p data-start-line="1" data-start-col="1" data-end-line="2" data-end-col="4">Foo
+bar</p>
+<hr data-start-line="4" data-start-col="1" data-end-line="4" data-end-col="4" />
+<p data-start-line="6" data-start-col="1" data-end-line="6" data-end-col="4">baz</p>

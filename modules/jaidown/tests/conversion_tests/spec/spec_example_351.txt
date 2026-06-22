@@ -1,0 +1,3 @@
+a * foo bar*
+<<<SPLIT>>>
+<p>a * foo bar*</p>

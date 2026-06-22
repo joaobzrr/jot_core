@@ -1,0 +1,5 @@
+[bar\\]: /uri
+
+[bar\\]
+<<<SPLIT>>>
+<p><a href="/uri">bar\</a></p>

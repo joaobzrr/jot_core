@@ -1,0 +1,9 @@
+[foo]: /url 'title
+
+with blank line'
+
+[foo]
+<<<SPLIT>>>
+<p data-start-line="1" data-start-col="1" data-end-line="1" data-end-col="19">[foo]: /url 'title</p>
+<p data-start-line="3" data-start-col="1" data-end-line="3" data-end-col="17">with blank line'</p>
+<p data-start-line="5" data-start-col="1" data-end-line="5" data-end-col="6">[foo]</p>

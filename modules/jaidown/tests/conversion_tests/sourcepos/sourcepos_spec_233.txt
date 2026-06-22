@@ -1,0 +1,9 @@
+> bar
+baz
+> foo
+<<<SPLIT>>>
+<blockquote data-start-line="1" data-start-col="1" data-end-line="3" data-end-col="6">
+<p data-start-line="1" data-start-col="3" data-end-line="3" data-end-col="6">bar
+baz
+foo</p>
+</blockquote>

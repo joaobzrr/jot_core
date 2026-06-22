@@ -1,0 +1,9 @@
+<DIV CLASS="foo">
+
+*Markdown*
+
+</DIV>
+<<<SPLIT>>>
+<DIV CLASS="foo">
+<p><em>Markdown</em></p>
+</DIV>

@@ -1,0 +1,5 @@
+<div class
+foo
+<<<SPLIT>>>
+<div class
+foo

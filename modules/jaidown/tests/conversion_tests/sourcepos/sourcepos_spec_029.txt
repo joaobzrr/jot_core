@@ -1,0 +1,3 @@
+&copy
+<<<SPLIT>>>
+<p data-start-line="1" data-start-col="1" data-end-line="1" data-end-col="6">&amp;copy</p>

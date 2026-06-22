@@ -1,0 +1,9 @@
+<div>
+
+*Emphasized* text.
+
+</div>
+<<<SPLIT>>>
+<div>
+<p data-start-line="3" data-start-col="1" data-end-line="3" data-end-col="19"><em data-start-line="3" data-start-col="1" data-end-line="3" data-end-col="13">Emphasized</em> text.</p>
+</div>

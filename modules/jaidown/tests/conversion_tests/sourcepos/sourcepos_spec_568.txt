@@ -1,0 +1,5 @@
+[foo](not a link)
+
+[foo]: /url1
+<<<SPLIT>>>
+<p data-start-line="1" data-start-col="1" data-end-line="1" data-end-col="18"><a href="/url1" data-start-line="1" data-start-col="1" data-end-line="1" data-end-col="6">foo</a>(not a link)</p>

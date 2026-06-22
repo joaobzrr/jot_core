@@ -1,0 +1,17 @@
+- foo
+- bar
+
+<!-- -->
+
+- baz
+- bim
+<<<SPLIT>>>
+<ul>
+<li>foo</li>
+<li>bar</li>
+</ul>
+<!-- -->
+<ul>
+<li>baz</li>
+<li>bim</li>
+</ul>

@@ -1,0 +1,7 @@
+The number of windows in my house is
+1.  The number of doors is 6.
+<<<SPLIT>>>
+<p data-start-line="1" data-start-col="1" data-end-line="1" data-end-col="37">The number of windows in my house is</p>
+<ol data-start-line="2" data-start-col="1" data-end-line="2" data-end-col="30">
+<li data-start-line="2" data-start-col="1" data-end-line="2" data-end-col="30">The number of doors is 6.</li>
+</ol>

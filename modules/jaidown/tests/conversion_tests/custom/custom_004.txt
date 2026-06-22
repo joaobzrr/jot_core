@@ -1,0 +1,11 @@
+- ```
+  foo
+- bar
+<<<SPLIT>>>
+<ul>
+<li>
+<pre><code>foo
+</code></pre>
+</li>
+<li>bar</li>
+</ul>

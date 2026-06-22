@@ -1,0 +1,5 @@
+123456789. ok
+<<<SPLIT>>>
+<ol start="123456789" data-start-line="1" data-start-col="1" data-end-line="1" data-end-col="14">
+<li data-start-line="1" data-start-col="1" data-end-line="1" data-end-col="14">ok</li>
+</ol>

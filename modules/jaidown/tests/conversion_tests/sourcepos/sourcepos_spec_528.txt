@@ -1,0 +1,5 @@
+[link [foo [bar]]][ref]
+
+[ref]: /uri
+<<<SPLIT>>>
+<p data-start-line="1" data-start-col="1" data-end-line="1" data-end-col="24"><a href="/uri" data-start-line="1" data-start-col="1" data-end-line="1" data-end-col="24">link [foo [bar]]</a></p>

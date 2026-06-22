@@ -1,0 +1,3 @@
+#	Foo
+<<<SPLIT>>>
+<h1 data-start-line="1" data-start-col="3" data-end-line="1" data-end-col="6">Foo</h1>

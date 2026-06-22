@@ -1,0 +1,5 @@
+**foo
+bar**
+<<<SPLIT>>>
+<p><strong>foo
+bar</strong></p>

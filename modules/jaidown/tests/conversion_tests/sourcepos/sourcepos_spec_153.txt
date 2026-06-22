@@ -1,0 +1,7 @@
+<div id="foo"
+  class="bar">
+</div>
+<<<SPLIT>>>
+<div id="foo"
+  class="bar">
+</div>

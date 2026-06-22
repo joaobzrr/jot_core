@@ -1,0 +1,5 @@
+![foo *bar*][]
+
+[foo *bar*]: train.jpg "train & tracks"
+<<<SPLIT>>>
+<p data-start-line="1" data-start-col="1" data-end-line="1" data-end-col="15"><img src="train.jpg" alt="foo bar" title="train &amp; tracks" data-start-line="1" data-start-col="1" data-end-line="1" data-end-col="15" /></p>

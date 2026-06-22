@@ -1,0 +1,9 @@
+[link](#fragment)
+
+[link](https://example.com#fragment)
+
+[link](https://example.com?foo=3#frag)
+<<<SPLIT>>>
+<p data-start-line="1" data-start-col="1" data-end-line="1" data-end-col="18"><a href="#fragment" data-start-line="1" data-start-col="1" data-end-line="1" data-end-col="18">link</a></p>
+<p data-start-line="3" data-start-col="1" data-end-line="3" data-end-col="37"><a href="https://example.com#fragment" data-start-line="3" data-start-col="1" data-end-line="3" data-end-col="37">link</a></p>
+<p data-start-line="5" data-start-col="1" data-end-line="5" data-end-col="39"><a href="https://example.com?foo=3#frag" data-start-line="5" data-start-col="1" data-end-line="5" data-end-col="39">link</a></p>

@@ -1,0 +1,9 @@
+Foo
+<div>
+bar
+</div>
+<<<SPLIT>>>
+<p>Foo</p>
+<div>
+bar
+</div>

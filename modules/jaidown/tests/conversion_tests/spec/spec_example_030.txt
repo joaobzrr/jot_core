@@ -1,0 +1,3 @@
+&MadeUpEntity;
+<<<SPLIT>>>
+<p>&amp;MadeUpEntity;</p>

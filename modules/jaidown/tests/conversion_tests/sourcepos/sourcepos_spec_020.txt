@@ -1,0 +1,3 @@
+<https://example.com?find=\*>
+<<<SPLIT>>>
+<p data-start-line="1" data-start-col="1" data-end-line="1" data-end-col="30"><a href="https://example.com?find=%5C*" data-start-line="1" data-start-col="1" data-end-line="1" data-end-col="30">https://example.com?find=\*</a></p>

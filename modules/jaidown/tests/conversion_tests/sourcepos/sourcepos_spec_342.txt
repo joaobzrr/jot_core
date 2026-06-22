@@ -1,0 +1,3 @@
+[not a `link](/foo`)
+<<<SPLIT>>>
+<p data-start-line="1" data-start-col="1" data-end-line="1" data-end-col="21">[not a <code data-start-line="1" data-start-col="8" data-end-line="1" data-end-col="20">link](/foo</code>)</p>

@@ -1,0 +1,5 @@
+003. ok
+<<<SPLIT>>>
+<ol start="3" data-start-line="1" data-start-col="1" data-end-line="1" data-end-col="8">
+<li data-start-line="1" data-start-col="1" data-end-line="1" data-end-col="8">ok</li>
+</ol>

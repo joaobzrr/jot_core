@@ -1,0 +1,5 @@
+<a  /><b2
+data="foo" >
+<<<SPLIT>>>
+<p data-start-line="1" data-start-col="1" data-end-line="2" data-end-col="13"><a  /><b2
+data="foo" ></p>

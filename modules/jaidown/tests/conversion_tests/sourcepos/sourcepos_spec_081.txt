@@ -1,0 +1,6 @@
+Foo *bar
+baz*
+====
+<<<SPLIT>>>
+<h1 data-start-line="1" data-start-col="1" data-end-line="3" data-end-col="5">Foo <em data-start-line="1" data-start-col="5" data-end-line="2" data-end-col="5">bar
+baz</em></h1>

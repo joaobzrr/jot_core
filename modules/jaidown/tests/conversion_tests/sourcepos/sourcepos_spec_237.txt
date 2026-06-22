@@ -1,0 +1,9 @@
+> ```
+foo
+```
+<<<SPLIT>>>
+<blockquote data-start-line="1" data-start-col="1" data-end-line="1" data-end-col="6">
+<pre><code data-start-line="1" data-start-col="3" data-end-line="1" data-end-col="6"></code></pre>
+</blockquote>
+<p data-start-line="2" data-start-col="1" data-end-line="2" data-end-col="4">foo</p>
+<pre><code data-start-line="3" data-start-col="1" data-end-line="3" data-end-col="4"></code></pre>

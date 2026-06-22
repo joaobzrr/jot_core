@@ -1,0 +1,13 @@
+>>> foo
+> bar
+>>baz
+<<<SPLIT>>>
+<blockquote>
+<blockquote>
+<blockquote>
+<p>foo
+bar
+baz</p>
+</blockquote>
+</blockquote>
+</blockquote>

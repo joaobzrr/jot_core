@@ -1,0 +1,10 @@
+foo
+*
+
+foo
+1.
+<<<SPLIT>>>
+<p>foo
+*</p>
+<p>foo
+1.</p>

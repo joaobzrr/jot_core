@@ -1,0 +1,7 @@
+[foo]
+[bar]
+
+[bar]: /url "title"
+<<<SPLIT>>>
+<p data-start-line="1" data-start-col="1" data-end-line="2" data-end-col="6">[foo]
+<a href="/url" title="title" data-start-line="2" data-start-col="1" data-end-line="2" data-end-col="6">bar</a></p>

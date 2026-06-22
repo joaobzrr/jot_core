@@ -1,0 +1,3 @@
+[](./target.md)
+<<<SPLIT>>>
+<p><a href="./target.md"></a></p>

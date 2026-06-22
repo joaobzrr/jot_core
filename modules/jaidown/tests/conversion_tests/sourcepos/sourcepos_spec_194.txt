@@ -1,0 +1,5 @@
+[Foo*bar\]]:my_(url) 'title (with parens)'
+
+[Foo*bar\]]
+<<<SPLIT>>>
+<p data-start-line="3" data-start-col="1" data-end-line="3" data-end-col="12"><a href="my_(url)" title="title (with parens)" data-start-line="3" data-start-col="1" data-end-line="3" data-end-col="12">Foo*bar]</a></p>

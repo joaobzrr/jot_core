@@ -1,0 +1,6 @@
+[foo]: <bar>(baz)
+
+[foo]
+<<<SPLIT>>>
+<p>[foo]: <bar>(baz)</p>
+<p>[foo]</p>

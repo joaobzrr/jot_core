@@ -1,0 +1,5 @@
+![foo *bar*][foobar]
+
+[FOOBAR]: train.jpg "train & tracks"
+<<<SPLIT>>>
+<p><img src="train.jpg" alt="foo bar" title="train &amp; tracks" /></p>

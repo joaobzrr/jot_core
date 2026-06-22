@@ -1,0 +1,8 @@
+<div>
+*foo*
+
+*bar*
+<<<SPLIT>>>
+<div>
+*foo*
+<p><em>bar</em></p>

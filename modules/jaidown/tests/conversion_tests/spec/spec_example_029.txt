@@ -1,0 +1,3 @@
+&copy
+<<<SPLIT>>>
+<p>&amp;copy</p>

@@ -1,0 +1,8 @@
+    chunk1
+      
+      chunk2
+<<<SPLIT>>>
+<pre><code data-start-line="1" data-start-col="1" data-end-line="3" data-end-col="13">chunk1
+  
+  chunk2
+</code></pre>

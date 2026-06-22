@@ -1,0 +1,15 @@
+<textarea>
+
+*foo*
+
+_bar_
+
+</textarea>
+<<<SPLIT>>>
+<textarea>
+
+*foo*
+
+_bar_
+
+</textarea>

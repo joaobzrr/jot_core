@@ -1,0 +1,7 @@
+    [foo]: /url "title"
+
+[foo]
+<<<SPLIT>>>
+<pre><code>[foo]: /url &quot;title&quot;
+</code></pre>
+<p>[foo]</p>

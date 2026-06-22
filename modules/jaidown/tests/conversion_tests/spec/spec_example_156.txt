@@ -1,0 +1,5 @@
+<div id="foo"
+*hi*
+<<<SPLIT>>>
+<div id="foo"
+*hi*

@@ -1,0 +1,8 @@
+-
+
+  foo
+<<<SPLIT>>>
+<ul>
+<li></li>
+</ul>
+<p>foo</p>
